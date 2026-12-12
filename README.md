@@ -30,7 +30,7 @@ and every release gets a version bump. By now Lepton is developed and
 released from *inside Lepton itself*: Claude Code runs in a Lepton terminal,
 and the ISO is built and published from there.
 
-What's in it, all in Elixir (about 74,000 lines):
+What's in it, all in Elixir (about 75,000 lines):
 
 - **The system**: init as PID 1, module loading, netlink networking with
   DHCP, Wi-Fi (via wpa_supplicant), Bluetooth, sound, USB storage and
