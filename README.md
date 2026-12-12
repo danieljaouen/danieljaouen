@@ -4,6 +4,8 @@ Software developer with a background in operations research. I like
 functional languages, the BEAM, Lisps, and tools that are configured the way
 I already work.
 
+More about me and my work: **[danieljaouen.com](https://danieljaouen.com/)**.
+
 ## Education
 
 **Cornell University**, B.S. in Operations Research, 2010
